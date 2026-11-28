@@ -1,0 +1,9 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+.hero-img { max-height: 286px; }
+.quote-panel {
+  box-sizing: border-box;
+  height: 285px;
+  padding: 12px;
+  overflow: hidden;
+}
+.footer { color: #666; }

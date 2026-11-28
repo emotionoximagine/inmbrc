@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+<rect width="1440" height="1120" fill="#080c12"/>
+<text x="48" y="48" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#9caec3" font-weight="700" text-anchor="start">RTX 2080 / BENCH LAB</text>
+<text x="1392" y="48" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="end">2026-10-18 · complete</text>
+<text x="48" y="112" font-family="DejaVu Sans, sans-serif" font-size="40" fill="#edf4fb" font-weight="700" text-anchor="start">Strata, measured end to end.</text>
+<text x="48" y="148" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#9caec3" font-weight="400" text-anchor="start">v0.1.45 stock vs Turing opt-ins · Flash-Next 125B Q2_0 · RTX 2080 8 GiB · Pi 1.3.0</text>
+<text x="48" y="176" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#9caec3" font-weight="400" text-anchor="start">128K context / int8 KV / 32K resident · identical NVMe files · AG-Bench v2.2 · 900 s/task</text>
+<rect x="48" y="210" width="326" height="140" rx="10" fill="#101720"/>
+<text x="68" y="241" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">Stock verifier passes</text>
+<text x="68" y="292" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#edf4fb" font-weight="700" text-anchor="start">11 / 11</text>
+<text x="68" y="325" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">1,190 s task wall</text>
+<rect x="390" y="210" width="326" height="140" rx="10" fill="#101720"/>
+<text x="410" y="241" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">Optimized verifier passes</text>
+<text x="410" y="292" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#75e6b2" font-weight="700" text-anchor="start">11 / 11</text>
+<text x="410" y="325" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">998 s task wall</text>
+<rect x="732" y="210" width="326" height="140" rx="10" fill="#101720"/>
+<text x="752" y="241" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">10-task wall change</text>
+<text x="752" y="292" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#edf4fb" font-weight="700" text-anchor="start">-25.2%</text>
+<text x="752" y="325" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Excludes task 8; one suite per arm</text>
+<rect x="1074" y="210" width="326" height="140" rx="10" fill="#101720"/>
+<text x="1094" y="241" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">32K prompt throughput</text>
+<text x="1094" y="292" font-family="DejaVu Sans, sans-serif" font-size="29" fill="#edf4fb" font-weight="700" text-anchor="start">695 tok/s</text>
+<text x="1094" y="325" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Median of three fixed probes</text>
+<rect x="48" y="374" width="816" height="600" rx="10" fill="#101720"/>
+<rect x="884" y="374" width="508" height="600" rx="10" fill="#101720"/>
+<text x="70" y="411" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#edf4fb" font-weight="700" text-anchor="start">Time per task</text>
+<text x="70" y="436" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Seconds · lower is better · failed tasks shown in red</text>
+<rect x="594" y="402" width="10" height="10" rx="5" fill="#778ba5"/>
+<text x="612" y="412" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Stock</text>
+<rect x="693" y="402" width="10" height="10" rx="5" fill="#75e6b2"/>
+<text x="711" y="412" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Optimized</text>
+<text x="70" y="484" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">01  Cart bugfix</text>
+<rect x="267" y="471" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="471" width="53.44418052256532" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="479" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">45 s</text>
+<rect x="267" y="484" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="484" width="34.441805225653205" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="492" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">29 s</text>
+<text x="70" y="526" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">02  React contract</text>
+<rect x="267" y="513" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="513" width="49.8812351543943" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="521" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">42 s</text>
+<rect x="267" y="526" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="526" width="47.50593824228029" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="534" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">40 s</text>
+<text x="70" y="568" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">03  Dependency upgrade</text>
+<rect x="267" y="555" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="555" width="275.53444180522564" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="563" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">232 s</text>
+<rect x="267" y="568" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="568" width="174.58432304038004" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="576" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">147 s</text>
+<text x="70" y="610" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">04  Python metrics</text>
+<rect x="267" y="597" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="597" width="21.377672209026127" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="605" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">18 s</text>
+<rect x="267" y="610" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="610" width="29.69121140142518" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="618" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">25 s</text>
+<text x="70" y="652" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">05  TypeScript migration</text>
+<rect x="267" y="639" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="639" width="143.70546318289786" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="647" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">121 s</text>
+<rect x="267" y="652" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="652" width="48.69358669833729" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="660" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">41 s</text>
+<text x="70" y="694" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">06  Pagination</text>
+<rect x="267" y="681" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="681" width="68.88361045130641" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="689" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">58 s</text>
+<rect x="267" y="694" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="694" width="41.56769596199525" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="702" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">35 s</text>
+<text x="70" y="736" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">07  ADR gateway</text>
+<rect x="267" y="723" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="723" width="80.76009501187649" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="731" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">68 s</text>
+<rect x="267" y="736" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="736" width="72.44655581947744" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="744" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">61 s</text>
+<text x="70" y="778" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">08  Python environment*</text>
+<rect x="267" y="765" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="765" width="497.62470308788596" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="773" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">419 s</text>
+<rect x="267" y="778" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="778" width="500.0" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="786" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">421 s</text>
+<text x="70" y="820" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">09  Access-log analysis</text>
+<rect x="267" y="807" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="807" width="51.06888361045131" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="815" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">43 s</text>
+<rect x="267" y="820" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="820" width="48.69358669833729" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="828" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">41 s</text>
+<text x="70" y="862" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">10  Bank filtering</text>
+<rect x="267" y="849" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="849" width="100.95011876484561" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="857" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">85 s</text>
+<rect x="267" y="862" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="862" width="74.82185273159145" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="870" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">63 s</text>
+<text x="70" y="904" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">11  Seating constraints</text>
+<rect x="267" y="891" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="891" width="70.07125890736341" height="7" rx="3" fill="#778ba5"/>
+<text x="835" y="899" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">59 s</text>
+<rect x="267" y="904" width="500" height="7" rx="3" fill="#192330"/>
+<rect x="267" y="904" width="112.82660332541568" height="7" rx="3" fill="#75e6b2"/>
+<text x="835" y="912" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#9caec3" font-weight="400" text-anchor="end">95 s</text>
+<text x="906" y="411" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#edf4fb" font-weight="700" text-anchor="start">Standard speed probes</text>
+<text x="906" y="436" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Fresh server per arm · 3 repetitions · medians</text>
+<text x="1185" y="473" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="end">Stock</text>
+<text x="1370" y="473" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="end">Optimized</text>
+<text x="906" y="509" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">Short decode</text>
+<text x="1185" y="509" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">42.9 tok/s</text>
+<text x="1370" y="509" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">47.1 tok/s</text>
+<text x="906" y="548" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">4K prefill</text>
+<text x="1185" y="548" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">660.6 tok/s</text>
+<text x="1370" y="548" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">677.2 tok/s</text>
+<text x="906" y="587" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">16K prefill</text>
+<text x="1185" y="587" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">657.8 tok/s</text>
+<text x="1370" y="587" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">697.1 tok/s</text>
+<text x="906" y="626" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">32K prefill</text>
+<text x="1185" y="626" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">644.8 tok/s</text>
+<text x="1370" y="626" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">695.4 tok/s</text>
+<text x="906" y="665" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">Agent first token</text>
+<text x="1185" y="665" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">5.6 s</text>
+<text x="1370" y="665" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">5.2 s</text>
+<text x="906" y="704" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">Agent decode</text>
+<text x="1185" y="704" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">43.0 tok/s</text>
+<text x="1370" y="704" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">45.3 tok/s</text>
+<text x="906" y="778" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#edf4fb" font-weight="700" text-anchor="start">Agent work performed</text>
+<text x="906" y="815" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Wall excluding task 8 (s)</text>
+<text x="1370" y="815" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">771 → 577</text>
+<text x="906" y="851" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Generated tokens</text>
+<text x="1370" y="851" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">37,761 → 39,427</text>
+<text x="906" y="887" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Tool executions</text>
+<text x="1370" y="887" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">130 → 119</text>
+<text x="906" y="923" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Aggregate decode (tok/s)</text>
+<text x="1370" y="923" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#edf4fb" font-weight="400" text-anchor="end">47.7 → 52.7</text>
+<text x="48" y="1009" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">One paired suite measures observed task time. Different agent trajectories can change token and tool work.</text>
+<text x="48" y="1034" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#9caec3" font-weight="400" text-anchor="start">*Task 8 was already green and its optimized agent read stock logs; excluded from the time-change headline.</text>
+<text x="48" y="1068" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#75e6b2" font-weight="400" text-anchor="start">Interactive details: benchmarks/index.html · Data: benchmarks/strata-0145-results.json</text>
+<text x="48" y="1092" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#9caec3" font-weight="400" text-anchor="start">Method and raw evidence: experiments/strata-0145-agbench-20261018/README.md</text>
+</svg>

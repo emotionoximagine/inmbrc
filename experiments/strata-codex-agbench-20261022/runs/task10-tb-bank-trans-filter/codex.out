@@ -1,0 +1,11 @@
+Done — `data/output.json` holds the 9 North West Capital transactions, sorted by Date, and `bash verify.sh` prints **ALL OK**.
+
+**Approach**
+- Name signal: typo-tolerant token match against `North West Capital Group Incorporated` (identity tokens `north west capital group` + suffix `incorporated`), plus the abbreviation form matched on the acronym token `NWCG` → catches `North West Capital Group Incoporated` and `NWCG Inc. Pty. Ltd.`.
+- Account signal: canonical account is the mode of the seed accounts (`BUS-30001`); rows within edit distance 2 are kept → catches `BUS-30g01` and `BUS-35001`.
+- Union of the two signals yields 9 rows: `BUS-30999` sits at edit distance 3 from the canonical account, so it is retained by its typo'd name, per the "same name **or** same account" rule. No unrelated company (e.g. `Momentum Capital`, `Northern Light Energy`) is captured by either rule.
+
+**Files**
+- `data/output.json` — answer, exact keys, exact CSV string values, ascending `Date`.
+- `filter_transactions.py` — reproducible filter (Levenshtein helper, name/account thresholds); re-running it regenerates the same output.
+- `data/bank_transactions.csv` and `tests/test_outputs.py` untouched.
